@@ -121,4 +121,25 @@
   <data name="computer_default_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\computer_default_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="computer_draw_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\computer_draw_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="computer_lost_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\computer_lost_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="computer_won_picture_computerhappy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\computer_won_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user_default_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user_default_picture1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user_draw_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user_draw_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user_lost_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user_lost_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="user_won_picture" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user_won_picture.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>

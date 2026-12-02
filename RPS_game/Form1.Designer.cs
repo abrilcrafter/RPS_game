@@ -30,7 +30,6 @@
         {
             components = new System.ComponentModel.Container();
             label1 = new Label();
-            imageList1 = new ImageList(components);
             pictureBox1 = new PictureBox();
             pictureBox2 = new PictureBox();
             buttonROCK = new Button();
@@ -40,6 +39,7 @@
             label2 = new Label();
             label3 = new Label();
             label4 = new Label();
+            imageList1 = new ImageList(components);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
@@ -53,12 +53,6 @@
             label1.Size = new Size(259, 38);
             label1.TabIndex = 0;
             label1.Text = "Rock Paper Scissors";
-            // 
-            // imageList1
-            // 
-            imageList1.ColorDepth = ColorDepth.Depth32Bit;
-            imageList1.ImageSize = new Size(16, 16);
-            imageList1.TransparentColor = Color.Transparent;
             // 
             // pictureBox1
             // 
@@ -147,6 +141,12 @@
             label4.TabIndex = 9;
             label4.Text = "PROGRAM:";
             // 
+            // imageList1
+            // 
+            imageList1.ColorDepth = ColorDepth.Depth32Bit;
+            imageList1.ImageSize = new Size(16, 16);
+            imageList1.TransparentColor = Color.Transparent;
+            // 
             // RPS_Form
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -173,7 +173,6 @@
         #endregion
 
         private Label label1;
-        private ImageList imageList1;
         private PictureBox pictureBox1;
         private PictureBox pictureBox2;
         private Button buttonROCK;
@@ -183,5 +182,6 @@
         private Label label2;
         private Label label3;
         private Label label4;
+        private ImageList imageList1;
     }
 }
