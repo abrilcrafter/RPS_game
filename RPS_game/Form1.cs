@@ -20,15 +20,17 @@ namespace RPS_game
 
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.Image = Properties.Resources.computer_default_picture;
+          
 
         }
-         public void setPlayerImage(Image playerImage)
+        public void setPlayerImage(Image playerImage)
         {
             pictureBox1.Image = playerImage;
         }
         private void startButton_Click(object sender, EventArgs e)
         {
             playButtonsEnabled();
+            statusLabel.Visible = false;
             pictureBox1.Image = Properties.Resources.user_default_picture;
             pictureBox2.Image = Properties.Resources.computer_default_picture;
             startButton.Enabled = false;
@@ -51,11 +53,13 @@ namespace RPS_game
 
         private async Task playingRound(int move)
         {
+            statusLabel.Visible = true;
+            statusLabel.ForeColor = Color.White;
             playButtonsDisabled();
-            label2.Text = "Computah is thinking...";
+            statusLabel.Text = "Computah is thinking...";
             await Task.Delay(2000);
             RoundResult result = GameDisplay.Gameplay(move);
-            label2.Text = result.message;
+            statusLabel.Text = result.message;
             playButtonsEnabled();
 
             if (result.outcome == gameResults.PLAYER_WIN)
@@ -63,19 +67,24 @@ namespace RPS_game
 
                 pictureBox1.Image = Properties.Resources.user_won_picture;
                 pictureBox2.Image = Properties.Resources.computer_lost_picture;
+                statusLabel.ForeColor = Color.SpringGreen;
+
+                
             }
             else if (result.outcome == gameResults.COMPUTER_WIN)
             {
                 pictureBox1.Image = Properties.Resources.user_lost_picture;
                 pictureBox2.Image = Properties.Resources.computer_won_picture_computerhappy;
+                statusLabel.ForeColor = Color.DarkRed;
             }
             else
             {
                 pictureBox1.Image = Properties.Resources.user_draw_picture;
                 pictureBox2.Image = Properties.Resources.computer_draw_picture;
+                statusLabel.ForeColor = Color.Lavender;
             }
         }
-        
+
 
         private async void buttonROCK_Click(object sender, EventArgs e)
         {
@@ -95,10 +104,10 @@ namespace RPS_game
             startButton.Enabled = true;
             playButtonsDisabled();
         }
-        
-       
-      
 
-        
+        //private void label1_Click(object sender, EventArgs e)
+        //{
+
+        //}
     }
 }

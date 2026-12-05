@@ -36,7 +36,7 @@
             buttonPAPER = new Button();
             buttonSCISSORS = new Button();
             startButton = new Button();
-            label2 = new Label();
+            statusLabel = new Label();
             label3 = new Label();
             label4 = new Label();
             imageList1 = new ImageList(components);
@@ -47,97 +47,127 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 14F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(343, 55);
+            label1.Font = new Font("Jokerman", 28F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.Purple;
+            label1.Location = new Point(278, 26);
+            label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(259, 38);
+            label1.Size = new Size(579, 82);
             label1.TabIndex = 0;
             label1.Text = "Rock Paper Scissors";
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(55, 231);
+            pictureBox1.BorderStyle = BorderStyle.Fixed3D;
+            pictureBox1.Location = new Point(57, 249);
+            pictureBox1.Margin = new Padding(4, 3, 4, 3);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(271, 372);
+            pictureBox1.Size = new Size(349, 413);
             pictureBox1.TabIndex = 1;
             pictureBox1.TabStop = false;
             // 
             // pictureBox2
             // 
-            pictureBox2.Location = new Point(611, 231);
+            pictureBox2.BorderStyle = BorderStyle.Fixed3D;
+            pictureBox2.Location = new Point(733, 249);
+            pictureBox2.Margin = new Padding(4, 3, 4, 3);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(289, 372);
+            pictureBox2.Size = new Size(365, 413);
             pictureBox2.TabIndex = 2;
             pictureBox2.TabStop = false;
             // 
             // buttonROCK
             // 
-            buttonROCK.Location = new Point(383, 311);
+            buttonROCK.BackColor = Color.RoyalBlue;
+            buttonROCK.FlatStyle = FlatStyle.Popup;
+            buttonROCK.ForeColor = Color.White;
+            buttonROCK.Location = new Point(475, 280);
+            buttonROCK.Margin = new Padding(4, 3, 4, 3);
             buttonROCK.Name = "buttonROCK";
-            buttonROCK.Size = new Size(158, 61);
+            buttonROCK.Size = new Size(190, 66);
             buttonROCK.TabIndex = 3;
             buttonROCK.Text = "ROCK";
-            buttonROCK.UseVisualStyleBackColor = true;
+            buttonROCK.UseVisualStyleBackColor = false;
             buttonROCK.Click += buttonROCK_Click;
             // 
             // buttonPAPER
             // 
-            buttonPAPER.Location = new Point(391, 400);
+            buttonPAPER.BackColor = Color.RoyalBlue;
+            buttonPAPER.FlatStyle = FlatStyle.Popup;
+            buttonPAPER.ForeColor = Color.WhiteSmoke;
+            buttonPAPER.Location = new Point(475, 400);
+            buttonPAPER.Margin = new Padding(4, 3, 4, 3);
             buttonPAPER.Name = "buttonPAPER";
-            buttonPAPER.Size = new Size(150, 58);
+            buttonPAPER.Size = new Size(190, 63);
             buttonPAPER.TabIndex = 4;
             buttonPAPER.Text = "PAPER";
-            buttonPAPER.UseVisualStyleBackColor = true;
+            buttonPAPER.UseVisualStyleBackColor = false;
             buttonPAPER.Click += buttonPAPER_Click;
             // 
             // buttonSCISSORS
             // 
-            buttonSCISSORS.Location = new Point(383, 482);
+            buttonSCISSORS.BackColor = Color.RoyalBlue;
+            buttonSCISSORS.FlatStyle = FlatStyle.Popup;
+            buttonSCISSORS.ForeColor = Color.White;
+            buttonSCISSORS.Location = new Point(475, 513);
+            buttonSCISSORS.Margin = new Padding(4, 3, 4, 3);
             buttonSCISSORS.Name = "buttonSCISSORS";
-            buttonSCISSORS.Size = new Size(171, 58);
+            buttonSCISSORS.Size = new Size(190, 63);
             buttonSCISSORS.TabIndex = 5;
             buttonSCISSORS.Text = "SCISSORS";
-            buttonSCISSORS.UseVisualStyleBackColor = true;
+            buttonSCISSORS.UseVisualStyleBackColor = false;
             buttonSCISSORS.Click += buttonSCISSORS_Click;
             // 
             // startButton
             // 
-            startButton.BackColor = Color.Chartreuse;
+            startButton.BackColor = Color.YellowGreen;
+            startButton.Font = new Font("Tahoma", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
             startButton.ForeColor = Color.Black;
-            startButton.Location = new Point(370, 114);
+            startButton.Location = new Point(436, 123);
+            startButton.Margin = new Padding(4, 3, 4, 3);
             startButton.Name = "startButton";
-            startButton.Size = new Size(190, 71);
+            startButton.Size = new Size(269, 80);
             startButton.TabIndex = 6;
             startButton.Text = "START";
             startButton.UseVisualStyleBackColor = false;
             startButton.Click += startButton_Click;
             // 
-            // label2
+            // statusLabel
             // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 12F, FontStyle.Bold | FontStyle.Italic | FontStyle.Underline, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.DarkOrchid;
-            label2.Location = new Point(66, 658);
-            label2.Name = "label2";
-            label2.Size = new Size(102, 32);
-            label2.TabIndex = 7;
-            label2.Text = "STATUS";
+            statusLabel.AutoSize = true;
+            statusLabel.BackColor = Color.Transparent;
+            statusLabel.Font = new Font("Trebuchet MS", 16F, FontStyle.Bold | FontStyle.Italic | FontStyle.Underline, GraphicsUnit.Point, 0);
+            statusLabel.ForeColor = Color.Lavender;
+            statusLabel.Location = new Point(57, 740);
+            statusLabel.Margin = new Padding(4, 0, 4, 0);
+            statusLabel.Name = "statusLabel";
+            statusLabel.Size = new Size(128, 40);
+            statusLabel.TabIndex = 7;
+            statusLabel.Text = "STATUS";
+            statusLabel.Visible = false;
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(66, 178);
+            label3.Font = new Font("Tahoma", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.MidnightBlue;
+            label3.Location = new Point(151, 201);
+            label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
-            label3.Size = new Size(76, 25);
+            label3.Size = new Size(107, 27);
             label3.TabIndex = 8;
             label3.Text = "PLAYER:";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(612, 175);
+            label4.BackColor = Color.MediumPurple;
+            label4.Font = new Font("Tahoma", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.DarkRed;
+            label4.Location = new Point(839, 201);
+            label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
-            label4.Size = new Size(102, 25);
+            label4.Size = new Size(134, 27);
             label4.TabIndex = 9;
             label4.Text = "PROGRAM:";
             // 
@@ -149,12 +179,13 @@
             // 
             // RPS_Form
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(12F, 27F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(964, 805);
+            BackColor = Color.MediumPurple;
+            ClientSize = new Size(1157, 869);
             Controls.Add(label4);
             Controls.Add(label3);
-            Controls.Add(label2);
+            Controls.Add(statusLabel);
             Controls.Add(startButton);
             Controls.Add(buttonSCISSORS);
             Controls.Add(buttonPAPER);
@@ -162,8 +193,10 @@
             Controls.Add(pictureBox2);
             Controls.Add(pictureBox1);
             Controls.Add(label1);
+            Font = new Font("Tahoma", 11F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Margin = new Padding(4, 3, 4, 3);
             Name = "RPS_Form";
-            Text = "Form1";
+            Text = "RPS";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
@@ -179,7 +212,7 @@
         private Button buttonPAPER;
         private Button buttonSCISSORS;
         private Button startButton;
-        private Label label2;
+        private Label statusLabel;
         private Label label3;
         private Label label4;
         private ImageList imageList1;
