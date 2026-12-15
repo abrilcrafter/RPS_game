@@ -11,6 +11,7 @@ namespace RPS_game
         public static RoundResult Gameplay(int userChoiceNumber)
         {
             RoundResult result = new RoundResult();
+            ScoreData scoreData = new ScoreData();
             Random random = new Random();
 
             // string filePath = @"C:\Users\abril\source\repos\RPS_game\scoreboard.json";
@@ -34,6 +35,7 @@ namespace RPS_game
             //  Console.WriteLine();
             // Console.WriteLine(p_ChoiceString + " vs " + userChoiceString);
 
+            //DRAW
             if (userChoiceNumber == p_Choice)
             {
                 //  Console.WriteLine("\nDraw! Continuing..");
@@ -44,7 +46,7 @@ namespace RPS_game
 
                 return result;
             }
-
+            //player wins
             else if (userChoiceNumber == 1 && p_Choice == 3 || userChoiceNumber == 2 && p_Choice == 1 || userChoiceNumber == 3 && p_Choice == 2)
             {
 
@@ -56,21 +58,28 @@ namespace RPS_game
 
                 result.outcome = gameResults.PLAYER_WIN;
                 result.message = "You Win!" + " User: " + userChoiceString + " beat " + "Program: " + p_ChoiceString;
+                scoreData.PlayerWins += 1;
 
-                return result;
+           
+
+              //  return result;
 
                 // Console.WriteLine("Your current win count: " + player.totalPoints);
 
 
             }
+            //player loses
             else
             {
                 //computer.AddPoint();
 
                 result.outcome = gameResults.COMPUTER_WIN;
                 result.message = "Computer wins!" + " Program: " + p_ChoiceString + " beat " + "User: " + userChoiceString;
+                scoreData.ComputerWins += 1;
 
-                return result;
+
+
+             //   return result;
 
                 //  return "The program wins!" + " Program: " +  p_ChoiceString + " beat " + "User: " + userChoiceString;
 
@@ -81,9 +90,12 @@ namespace RPS_game
 
 
             }
+            JsonHelper.saveScores("scoreboard.json", scoreData);
+            return result;
 
 
-            // JsonHelper.saveScores(filePath, scoreData.humanScore);
+
+             
             //  JsonHelper.saveScores(filePath, scoreData.computerScore);
 
         }

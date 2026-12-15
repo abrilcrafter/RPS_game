@@ -12,7 +12,7 @@ namespace RPS_game;
         WriteIndented = true
     };
 
-    public static void saveScores(string filePath, int points)
+    public static void saveScores<T>(string filePath, T collectingPoints)
     {
         try
         {
@@ -23,7 +23,7 @@ namespace RPS_game;
                 Directory.CreateDirectory(directory);
             }
 
-            var json = JsonSerializer.Serialize(points, options);
+            var json = JsonSerializer.Serialize(collectingPoints, options);
             File.WriteAllText(filePath, json);
         }catch(Exception e)
         {

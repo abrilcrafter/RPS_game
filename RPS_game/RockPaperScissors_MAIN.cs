@@ -30,9 +30,7 @@ namespace RPS_game
 
        //     Console.WriteLine("\nPress any key to start...");
 
-                ScoreData computer = new ScoreData(computerName);
-                ScoreData player = new ScoreData(username);
-
+             
           //  Console.ReadKey(true);
 
 

@@ -40,6 +40,7 @@
             label3 = new Label();
             label4 = new Label();
             imageList1 = new ImageList(components);
+            openScoreboard = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
@@ -177,12 +178,25 @@
             imageList1.ImageSize = new Size(16, 16);
             imageList1.TransparentColor = Color.Transparent;
             // 
+            // openScoreboard
+            // 
+            openScoreboard.BackColor = Color.CornflowerBlue;
+            openScoreboard.FlatStyle = FlatStyle.Popup;
+            openScoreboard.Location = new Point(894, 40);
+            openScoreboard.Name = "openScoreboard";
+            openScoreboard.Size = new Size(204, 68);
+            openScoreboard.TabIndex = 10;
+            openScoreboard.Text = "Scoreboard";
+            openScoreboard.UseVisualStyleBackColor = false;
+            openScoreboard.Click += openScoreboard_Click;
+            // 
             // RPS_Form
             // 
             AutoScaleDimensions = new SizeF(12F, 27F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.MediumPurple;
             ClientSize = new Size(1157, 869);
+            Controls.Add(openScoreboard);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(statusLabel);
@@ -216,5 +230,6 @@
         private Label label3;
         private Label label4;
         private ImageList imageList1;
+        private Button openScoreboard;
     }
 }

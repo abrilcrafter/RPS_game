@@ -20,7 +20,7 @@ namespace RPS_game
 
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.Image = Properties.Resources.computer_default_picture;
-          
+
 
         }
         public void setPlayerImage(Image playerImage)
@@ -69,7 +69,7 @@ namespace RPS_game
                 pictureBox2.Image = Properties.Resources.computer_lost_picture;
                 statusLabel.ForeColor = Color.SpringGreen;
 
-                
+
             }
             else if (result.outcome == gameResults.COMPUTER_WIN)
             {
@@ -103,6 +103,12 @@ namespace RPS_game
             await playingRound(3);
             startButton.Enabled = true;
             playButtonsDisabled();
+        }
+
+        private void openScoreboard_Click(object sender, EventArgs e)
+        {
+            ScoreboardForm secondForm = new ScoreboardForm();
+            secondForm.Show();
         }
 
         //private void label1_Click(object sender, EventArgs e)
