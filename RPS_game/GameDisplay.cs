@@ -8,10 +8,11 @@ namespace RPS_game
 {
     internal class GameDisplay
     {
+        private static ScoreData scoreData = new ScoreData();
         public static RoundResult Gameplay(int userChoiceNumber)
         {
             RoundResult result = new RoundResult();
-            ScoreData scoreData = new ScoreData();
+          
             Random random = new Random();
 
             // string filePath = @"C:\Users\abril\source\repos\RPS_game\scoreboard.json";
