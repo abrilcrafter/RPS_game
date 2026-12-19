@@ -6,9 +6,9 @@ using System.Text;
 
 namespace RPS_game
 {
-    internal class GameDisplay
+    internal class GameLogic
     {
-        private static ScoreData scoreData = new ScoreData();
+        public static ScoreData scoreData = new ScoreData();
         public static RoundResult Gameplay(int userChoiceNumber)
         {
             RoundResult result = new RoundResult();
@@ -19,7 +19,7 @@ namespace RPS_game
 
             // ScoreData scoreSavedData = JsonHelper.loadScores(filePath);
 
-            string userChoiceString = GameMovesNames.GameMovements(userChoiceNumber);
+            string userChoiceString = GameMovesNames.GameMovements(userChoiceNumber); 
 
             // Console.WriteLine(player.userName + " hits: " + userChoiceString + "\n");
 
@@ -91,7 +91,7 @@ namespace RPS_game
 
 
             }
-            JsonHelper.saveScores("scoreboard.json", scoreData);
+            JsonHelper.saveScores("scoreboard1.json", scoreData);
             return result;
 
 

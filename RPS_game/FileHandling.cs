@@ -16,7 +16,7 @@ namespace RPS_game;
     {
         try
         {
-            string directory = Path.GetDirectoryName("scoreboard.json");
+            string directory = Path.GetDirectoryName("scoreboard1.json");
 
             if (!string.IsNullOrEmpty(directory) && !Directory.Exists(directory))
             {
@@ -24,7 +24,7 @@ namespace RPS_game;
             }
 
             var json = JsonSerializer.Serialize(collectingPoints, options);
-            File.WriteAllText(filePath, json);
+            File.WriteAllText(filePath, json); //crashes for some reason..
         }catch(Exception e)
         {
             throw new Exception($"Error saving to JSON file: {e.Message}", e);

@@ -64,7 +64,7 @@ namespace RPS_game
                 }
                
                
-                GameDisplay.Gameplay(userChoiceNum);
+                GameLogic.Gameplay(userChoiceNum);
                 quitOrContinue = InputValidator.CheckStrings("\nContinue game? (y/n)");
                 //FileHandling.FileCreation();
             }

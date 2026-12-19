@@ -8,11 +8,41 @@ using System.Windows.Forms;
 
 namespace RPS_game
 {
+   
     public partial class ScoreboardForm : Form
     {
+     
         public ScoreboardForm()
-        {
+        {  
+           
             InitializeComponent();
+            showScore();
+
+        }
+        private void showScore()
+        {
+
+
+            try
+            {
+                
+               ScoreData scoreData = JsonHelper.loadScores("scoreboard1.json");
+
+                playerlabel.Text = scoreData.PlayerWins.ToString();
+                computerlabel.Text = scoreData.ComputerWins.ToString();
+               
+                    
+                     
+               
+            }catch (Exception ex) {
+
+                tempErrorLabel.Text = ex.Message;
+
+                }
+            
+
+           
+            
         }
     }
 }

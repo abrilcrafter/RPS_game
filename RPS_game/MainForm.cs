@@ -58,7 +58,7 @@ namespace RPS_game
             playButtonsDisabled();
             statusLabel.Text = "Computah is thinking...";
             await Task.Delay(2000);
-            RoundResult result = GameDisplay.Gameplay(move);
+            RoundResult result = GameLogic.Gameplay(move);
             statusLabel.Text = result.message;
             playButtonsEnabled();
 

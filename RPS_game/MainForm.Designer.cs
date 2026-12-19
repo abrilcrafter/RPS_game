@@ -48,12 +48,12 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Jokerman", 28F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.Purple;
-            label1.Location = new Point(278, 26);
+            label1.Font = new Font("Matura MT Script Capitals", 28F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(139, 232, 203);
+            label1.Location = new Point(13, 24);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(579, 82);
+            label1.Size = new Size(581, 75);
             label1.TabIndex = 0;
             label1.Text = "Rock Paper Scissors";
             // 
@@ -79,13 +79,13 @@
             // 
             // buttonROCK
             // 
-            buttonROCK.BackColor = Color.RoyalBlue;
+            buttonROCK.BackColor = Color.FromArgb(156, 122, 151);
             buttonROCK.FlatStyle = FlatStyle.Popup;
             buttonROCK.ForeColor = Color.White;
-            buttonROCK.Location = new Point(475, 280);
+            buttonROCK.Location = new Point(471, 281);
             buttonROCK.Margin = new Padding(4, 3, 4, 3);
             buttonROCK.Name = "buttonROCK";
-            buttonROCK.Size = new Size(190, 66);
+            buttonROCK.Size = new Size(209, 88);
             buttonROCK.TabIndex = 3;
             buttonROCK.Text = "ROCK";
             buttonROCK.UseVisualStyleBackColor = false;
@@ -93,13 +93,13 @@
             // 
             // buttonPAPER
             // 
-            buttonPAPER.BackColor = Color.RoyalBlue;
+            buttonPAPER.BackColor = Color.FromArgb(136, 141, 167);
             buttonPAPER.FlatStyle = FlatStyle.Popup;
             buttonPAPER.ForeColor = Color.WhiteSmoke;
-            buttonPAPER.Location = new Point(475, 400);
+            buttonPAPER.Location = new Point(471, 401);
             buttonPAPER.Margin = new Padding(4, 3, 4, 3);
             buttonPAPER.Name = "buttonPAPER";
-            buttonPAPER.Size = new Size(190, 63);
+            buttonPAPER.Size = new Size(209, 85);
             buttonPAPER.TabIndex = 4;
             buttonPAPER.Text = "PAPER";
             buttonPAPER.UseVisualStyleBackColor = false;
@@ -107,13 +107,13 @@
             // 
             // buttonSCISSORS
             // 
-            buttonSCISSORS.BackColor = Color.RoyalBlue;
+            buttonSCISSORS.BackColor = Color.FromArgb(126, 162, 170);
             buttonSCISSORS.FlatStyle = FlatStyle.Popup;
             buttonSCISSORS.ForeColor = Color.White;
-            buttonSCISSORS.Location = new Point(475, 513);
+            buttonSCISSORS.Location = new Point(471, 514);
             buttonSCISSORS.Margin = new Padding(4, 3, 4, 3);
             buttonSCISSORS.Name = "buttonSCISSORS";
-            buttonSCISSORS.Size = new Size(190, 63);
+            buttonSCISSORS.Size = new Size(209, 85);
             buttonSCISSORS.TabIndex = 5;
             buttonSCISSORS.Text = "SCISSORS";
             buttonSCISSORS.UseVisualStyleBackColor = false;
@@ -121,13 +121,14 @@
             // 
             // startButton
             // 
-            startButton.BackColor = Color.YellowGreen;
+            startButton.BackColor = Color.DarkSeaGreen;
+            startButton.FlatStyle = FlatStyle.Popup;
             startButton.Font = new Font("Tahoma", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            startButton.ForeColor = Color.Black;
-            startButton.Location = new Point(436, 123);
+            startButton.ForeColor = Color.White;
+            startButton.Location = new Point(410, 125);
             startButton.Margin = new Padding(4, 3, 4, 3);
             startButton.Name = "startButton";
-            startButton.Size = new Size(269, 80);
+            startButton.Size = new Size(326, 80);
             startButton.TabIndex = 6;
             startButton.Text = "START";
             startButton.UseVisualStyleBackColor = false;
@@ -151,8 +152,8 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Tahoma", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.ForeColor = Color.MidnightBlue;
-            label3.Location = new Point(151, 201);
+            label3.ForeColor = Color.CornflowerBlue;
+            label3.Location = new Point(57, 201);
             label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
             label3.Size = new Size(107, 27);
@@ -162,10 +163,10 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.BackColor = Color.MediumPurple;
+            label4.BackColor = Color.FromArgb(48, 54, 51);
             label4.Font = new Font("Tahoma", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.ForeColor = Color.DarkRed;
-            label4.Location = new Point(839, 201);
+            label4.ForeColor = Color.IndianRed;
+            label4.Location = new Point(948, 201);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(134, 27);
@@ -182,7 +183,8 @@
             // 
             openScoreboard.BackColor = Color.CornflowerBlue;
             openScoreboard.FlatStyle = FlatStyle.Popup;
-            openScoreboard.Location = new Point(894, 40);
+            openScoreboard.ForeColor = SystemColors.ButtonFace;
+            openScoreboard.Location = new Point(907, 31);
             openScoreboard.Name = "openScoreboard";
             openScoreboard.Size = new Size(204, 68);
             openScoreboard.TabIndex = 10;
@@ -194,7 +196,7 @@
             // 
             AutoScaleDimensions = new SizeF(12F, 27F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.MediumPurple;
+            BackColor = Color.FromArgb(48, 54, 51);
             ClientSize = new Size(1157, 869);
             Controls.Add(openScoreboard);
             Controls.Add(label4);
