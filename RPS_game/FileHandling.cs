@@ -12,19 +12,19 @@ namespace RPS_game;
         WriteIndented = true
     };
 
-    public static void saveScores(string filePath, int points)
+    public static void saveScores<T>(string filePath, T collectingPoints)
     {
         try
         {
-            string directory = Path.GetDirectoryName("scoreboard.json");
+            string directory = Path.GetDirectoryName("scoreboard1.json");
 
             if (!string.IsNullOrEmpty(directory) && !Directory.Exists(directory))
             {
                 Directory.CreateDirectory(directory);
             }
 
-            var json = JsonSerializer.Serialize(points, options);
-            File.WriteAllText(filePath, json);
+            var json = JsonSerializer.Serialize(collectingPoints, options);
+            File.WriteAllText(filePath, json); //crashes for some reason..
         }catch(Exception e)
         {
             throw new Exception($"Error saving to JSON file: {e.Message}", e);
