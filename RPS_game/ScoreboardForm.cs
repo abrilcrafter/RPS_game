@@ -35,7 +35,7 @@ namespace RPS_game
                      
                
             }catch (Exception ex) {
-
+                tempErrorLabel.Visible = true;
                 tempErrorLabel.Text = ex.Message;
 
                 }

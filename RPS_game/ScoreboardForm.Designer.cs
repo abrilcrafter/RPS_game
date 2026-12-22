@@ -39,20 +39,22 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 12F);
+            label1.Font = new Font("Tahoma", 11F, FontStyle.Bold);
+            label1.ForeColor = Color.CornflowerBlue;
             label1.Location = new Point(123, 133);
             label1.Name = "label1";
-            label1.Size = new Size(91, 32);
+            label1.Size = new Size(99, 27);
             label1.TabIndex = 0;
             label1.Text = "PLAYER";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 12F);
+            label2.Font = new Font("Tahoma", 11F, FontStyle.Bold);
+            label2.ForeColor = Color.IndianRed;
             label2.Location = new Point(520, 133);
             label2.Name = "label2";
-            label2.Size = new Size(136, 32);
+            label2.Size = new Size(137, 27);
             label2.TabIndex = 1;
             label2.Text = "COMPUTER";
             // 
@@ -60,7 +62,8 @@
             // 
             playerlabel.AutoSize = true;
             playerlabel.Font = new Font("Segoe UI", 16F);
-            playerlabel.Location = new Point(143, 255);
+            playerlabel.ForeColor = SystemColors.ButtonFace;
+            playerlabel.Location = new Point(148, 237);
             playerlabel.Name = "playerlabel";
             playerlabel.Size = new Size(37, 45);
             playerlabel.TabIndex = 2;
@@ -70,7 +73,8 @@
             // 
             computerlabel.AutoSize = true;
             computerlabel.Font = new Font("Segoe UI", 16F);
-            computerlabel.Location = new Point(560, 255);
+            computerlabel.ForeColor = SystemColors.ButtonFace;
+            computerlabel.Location = new Point(580, 237);
             computerlabel.Name = "computerlabel";
             computerlabel.Size = new Size(37, 45);
             computerlabel.TabIndex = 3;
@@ -79,28 +83,32 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label5.Location = new Point(268, 27);
+            label5.Font = new Font("Matura MT Script Capitals", 23F);
+            label5.ForeColor = Color.FromArgb(139, 232, 203);
+            label5.Location = new Point(34, 32);
             label5.Name = "label5";
-            label5.Size = new Size(244, 48);
+            label5.Size = new Size(257, 61);
             label5.TabIndex = 4;
-            label5.Text = "SCOREBOARD";
+            label5.Text = "Scoreboard";
             // 
             // tempErrorLabel
             // 
             tempErrorLabel.AutoSize = true;
             tempErrorLabel.BackColor = Color.IndianRed;
             tempErrorLabel.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            tempErrorLabel.ForeColor = SystemColors.ButtonHighlight;
             tempErrorLabel.Location = new Point(44, 433);
             tempErrorLabel.Name = "tempErrorLabel";
             tempErrorLabel.Size = new Size(78, 32);
             tempErrorLabel.TabIndex = 5;
             tempErrorLabel.Text = "label3";
+            tempErrorLabel.Visible = false;
             // 
             // ScoreboardForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(48, 54, 51);
             ClientSize = new Size(784, 534);
             Controls.Add(tempErrorLabel);
             Controls.Add(label5);

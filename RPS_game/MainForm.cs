@@ -75,7 +75,7 @@ namespace RPS_game
             {
                 pictureBox1.Image = Properties.Resources.user_lost_picture;
                 pictureBox2.Image = Properties.Resources.computer_won_picture_computerhappy;
-                statusLabel.ForeColor = Color.DarkRed;
+                statusLabel.ForeColor = Color.IndianRed;
             }
             else
             {

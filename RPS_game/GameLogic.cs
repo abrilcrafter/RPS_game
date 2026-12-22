@@ -8,10 +8,11 @@ namespace RPS_game
 {
     internal class GameLogic
     {
-        public static ScoreData scoreData = new ScoreData();
+      //  public static ScoreData scoreData = new ScoreData();
         public static RoundResult Gameplay(int userChoiceNumber)
         {
             RoundResult result = new RoundResult();
+            ScoreData scoreData = JsonHelper.loadScores("scoreboard1.json");
           
             Random random = new Random();
 
@@ -59,7 +60,9 @@ namespace RPS_game
 
                 result.outcome = gameResults.PLAYER_WIN;
                 result.message = "You Win!" + " User: " + userChoiceString + " beat " + "Program: " + p_ChoiceString;
-                scoreData.PlayerWins += 1;
+                 scoreData.PlayerWins += 1;
+
+                //scoreData.PlayerWins += 1;
 
            
 
@@ -76,7 +79,7 @@ namespace RPS_game
 
                 result.outcome = gameResults.COMPUTER_WIN;
                 result.message = "Computer wins!" + " Program: " + p_ChoiceString + " beat " + "User: " + userChoiceString;
-                scoreData.ComputerWins += 1;
+               scoreData.ComputerWins += 1;
 
 
 
