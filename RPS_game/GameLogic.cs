@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Drawing.Text;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 
 
@@ -11,8 +12,9 @@ namespace RPS_game
       //  public static ScoreData scoreData = new ScoreData();
         public static RoundResult Gameplay(int userChoiceNumber)
         {
+         //   const string SCOREBOARD_FILENAME = "scoreboard1.json";
             RoundResult result = new RoundResult();
-            ScoreData scoreData = JsonHelper.loadScores("scoreboard1.json");
+            ScoreData scoreData = JsonHelper.loadScores(JsonHelper.SCOREBOARD_FILENAME);
           
             Random random = new Random();
 
@@ -94,7 +96,7 @@ namespace RPS_game
 
 
             }
-            JsonHelper.saveScores("scoreboard1.json", scoreData);
+            JsonHelper.saveScores(JsonHelper.SCOREBOARD_FILENAME, scoreData);
             return result;
 
 
