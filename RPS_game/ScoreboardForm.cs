@@ -26,7 +26,7 @@ namespace RPS_game
             try
             {
                 
-               ScoreData scoreData = JsonHelper.loadScores("scoreboard1.json");
+               ScoreData scoreData = JsonHelper.loadScores(JsonHelper.SCOREBOARD_FILENAME);
 
                 playerlabel.Text = scoreData.PlayerWins.ToString();
                 computerlabel.Text = scoreData.ComputerWins.ToString();

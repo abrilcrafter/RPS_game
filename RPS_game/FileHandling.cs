@@ -4,8 +4,9 @@ using System.Text.Json;
 
 namespace RPS_game;
 
-   public static class JsonHelper
-    {
+public static class JsonHelper
+{
+    public const string SCOREBOARD_FILENAME = "scoreboard1.json";
 
     private static JsonSerializerOptions options = new JsonSerializerOptions
     {
@@ -14,9 +15,10 @@ namespace RPS_game;
 
     public static void saveScores<T>(string filePath, T collectingPoints)
     {
+
         try
         {
-            string directory = Path.GetDirectoryName("scoreboard1.json");
+            string directory = Path.GetDirectoryName(filePath);
 
             if (!string.IsNullOrEmpty(directory) && !Directory.Exists(directory))
             {
@@ -24,8 +26,9 @@ namespace RPS_game;
             }
 
             var json = JsonSerializer.Serialize(collectingPoints, options);
-            File.WriteAllText(filePath, json); //crashes for some reason..
-        }catch(Exception e)
+            File.WriteAllText(filePath, json);
+        }
+        catch (Exception e)
         {
             throw new Exception($"Error saving to JSON file: {e.Message}", e);
         }
@@ -34,41 +37,60 @@ namespace RPS_game;
     //
     public static ScoreData loadScores(string filePath)
     {
-
-        if (!File.Exists(filePath))
+        string fileContent = File.ReadAllText(filePath);
+        try
         {
-            throw new FileNotFoundException("File does not exist!");
+
+            if (!File.Exists(filePath))
+            {
+                throw new FileNotFoundException("File does not exist!");
+            }
+            else if (string.IsNullOrEmpty(fileContent))
+            {
+                throw new Exception("File is empty!");
+            }
+            else
+            {
+                var json = File.ReadAllText(filePath);
+                ScoreData scores = JsonSerializer.Deserialize<ScoreData>(json, options);
+
+                if (scores == null)
+                {
+                    throw new Exception("Deserialized scores are null");
+                }
+
+                return scores;
+            }
+
+
+        }
+        catch (Exception e)
+        {
+            throw new Exception($"Error loading scores: {e.Message}", e);
+        }
         }
 
-        var json = File.ReadAllText(filePath);
-        ScoreData scores = JsonSerializer.Deserialize<ScoreData>(json, options);
 
-        if(scores == null)
-        {
-            throw new Exception("Deserialized scores are null");
-        }
 
-        return scores;
-    }
 
-        //string filePath = @"C:\Users\abril\source\repos\RPS_game\results.txt";
+    //string filePath = @"C:\Users\abril\source\repos\RPS_game\results.txt";
 
-        //File.Create(filePath).Close();
+    //File.Create(filePath).Close();
 
-        //if (File.Exists(filePath));
-        //{
-        //   // Console.WriteLine("File exists!");
+    //if (File.Exists(filePath));
+    //{
+    //   // Console.WriteLine("File exists!");
 
-        //    string[] lines = File.ReadAllLines(filePath);
-        //    foreach (string line in lines)
-        //    {
-        //        Console.WriteLine(line);
-        //    }
-        //}
-        //else { Console.WriteLine("Error with creating or reading file content"); }
-        
+    //    string[] lines = File.ReadAllLines(filePath);
+    //    foreach (string line in lines)
+    //    {
+    //        Console.WriteLine(line);
+    //    }
+    //}
+    //else { Console.WriteLine("Error with creating or reading file content"); }
 
-    
+
+
     //public static void addWins()
     //{
 
@@ -87,6 +109,6 @@ namespace RPS_game;
     //        file.Write(text.ToString());
     //    }
 
-    }
+}
 
 
